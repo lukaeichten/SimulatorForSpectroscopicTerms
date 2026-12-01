@@ -22,7 +22,7 @@
     "format": "prettier --write ."
   },
   "dependencies": {
-    "bootstrap": "^5.3.8"
+    "bootstrap": "^5.3.9"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
